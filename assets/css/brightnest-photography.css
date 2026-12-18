@@ -1,0 +1,265 @@
+
+/* BrightNest Photographic Design System */
+
+.bn-photo-intro.hero {
+    padding: .75rem 0 1.75rem;
+}
+
+.bn-intro-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+    gap: clamp(1.3rem, 3vw, 2.4rem);
+    align-items: center;
+}
+
+.bn-intro-copy h2 {
+    font-size: clamp(1.8rem, 3.2vw, 2.35rem);
+    line-height: 1.2;
+}
+
+.bn-photo {
+    margin: 0;
+    min-width: 0;
+}
+
+.bn-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.bn-hero-photo img {
+    box-shadow: 0 12px 30px rgba(31, 42, 38, .13);
+}
+
+.bn-photo figcaption {
+    padding: .65rem 0 0;
+    font-size: .88rem;
+    line-height: 1.5;
+    color: #52635c;
+}
+
+.bn-photo-link {
+    display: block;
+    border-radius: 12px;
+}
+
+.bn-photo-link:hover img {
+    box-shadow: 0 6px 20px rgba(31, 42, 38, .12);
+}
+
+.bn-home-grid,
+.bn-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.2rem;
+    align-items: start;
+}
+
+.bn-photo-card,
+.bn-gallery-card {
+    background: #fff;
+    border: 1px solid #e7dfd4;
+    border-radius: 14px;
+    padding: 1rem;
+    box-shadow: 0 8px 22px rgba(31, 42, 38, .045);
+    min-width: 0;
+    scroll-margin-top: 1rem;
+}
+
+.bn-photo-card h3,
+.bn-gallery-card h3 {
+    margin: 0 0 .7rem;
+    font-size: 1.1rem;
+    color: #2f5d50;
+}
+
+.bn-photo-card img {
+    aspect-ratio: 16/10;
+    object-fit: cover;
+}
+
+.bn-values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.bn-values-grid .card {
+    margin-bottom: 0;
+}
+
+.bn-values-grid h2 {
+    font-size: 1.2rem;
+}
+
+.bn-photo-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+    margin: 1.2rem 0 1.6rem;
+}
+
+.bn-photo-nav a {
+    border: 1px solid #c8d7cd;
+    border-radius: 2rem;
+    padding: .45rem .8rem;
+    background: #f3f7f4;
+    color: #2f5d50;
+    font-size: .9rem;
+}
+
+.bn-photo-action {
+    justify-content: center;
+    margin: 1.6rem 0 0;
+}
+
+.bn-gallery-details {
+    margin-top: 1rem;
+    border-top: 1px solid #e7dfd4;
+}
+
+.bn-gallery-details summary {
+    cursor: pointer;
+    color: #2f5d50;
+    font-weight: 600;
+    padding: .8rem 0 .3rem;
+}
+
+.bn-extra-grid {
+    display: grid;
+    gap: 1rem;
+    padding: .8rem 0 0;
+}
+
+.bn-photo-note {
+    color: #52635c;
+    font-size: .88rem;
+    margin: .7rem 0 0;
+}
+
+.bn-photo-section a:focus-visible,
+.bn-gallery-details summary:focus-visible,
+.bn-lightbox-close:focus-visible {
+    outline: 3px solid #2f5d50;
+    outline-offset: 4px;
+}
+
+.bn-lightbox {
+    width: min(94vw, 1100px);
+    max-width: 94vw;
+    max-height: 94vh;
+    border: 0;
+    border-radius: 14px;
+    padding: 1rem;
+    color: #2f3a36;
+    background: #fff;
+}
+
+.bn-lightbox::backdrop {
+    background: rgba(18, 26, 23, .83);
+}
+
+.bn-lightbox-close {
+    display: block;
+    margin: 0 0 .8rem auto;
+    cursor: pointer;
+    border: 0;
+}
+
+.bn-lightbox-media img {
+    display: block;
+    max-width: 100%;
+    max-height: 72vh;
+    width: auto;
+    height: auto;
+    margin: auto;
+    border-radius: 8px;
+}
+
+.bn-lightbox-caption {
+    margin: .65rem 0 0;
+    text-align: center;
+    font-size: .95rem;
+}
+
+@media (max-width: 760px) {
+
+    .bn-intro-grid,
+    .bn-home-grid,
+    .bn-gallery-grid,
+    .bn-values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bn-photo-intro.hero {
+        padding: .25rem 0 1rem;
+    }
+
+    .bn-photo-card,
+    .bn-gallery-card {
+        padding: .85rem;
+    }
+
+}
+
+
+/* BrightNest First-Release Credibility Strip */
+
+.bn-credibility-strip {
+    margin: 0 0 2.75rem;
+}
+
+.bn-credibility-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: #eef3ef;
+    border: 1px solid #d6e1d9;
+    border-radius: 14px;
+}
+
+.bn-credibility-list li {
+    text-align: center;
+    padding: 1rem .7rem;
+    min-width: 0;
+}
+
+.bn-credibility-list li + li {
+    border-left: 1px solid #d6e1d9;
+}
+
+.bn-credibility-list strong {
+    display: block;
+    color: #2f5d50;
+    font-size: 1.02rem;
+    line-height: 1.4;
+}
+
+.bn-credibility-list span {
+    display: block;
+    margin-top: .3rem;
+    color: #52635c;
+    font-size: .87rem;
+}
+
+@media (max-width: 640px) {
+
+    .bn-credibility-list {
+        grid-template-columns: 1fr;
+    }
+
+    .bn-credibility-list li {
+        text-align: left;
+        padding: .85rem 1rem;
+    }
+
+    .bn-credibility-list li + li {
+        border-left: 0;
+        border-top: 1px solid #d6e1d9;
+    }
+
+}
