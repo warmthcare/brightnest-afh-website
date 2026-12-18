@@ -263,3 +263,113 @@
     }
 
 }
+
+
+/* BrightNest Release 2 — Interior pages */
+
+.bn-r2-photo-grid,
+.bn-r2-services-grid {
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.2rem;
+    align-items: start;
+
+}
+
+.bn-r2-photo-grid.bn-r2-three,
+.bn-r2-credentials {
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+
+}
+
+.bn-r2-services-grid .card,
+.bn-r2-credentials .card {
+
+    margin-bottom: 0;
+
+}
+
+.bn-r2-credentials {
+
+    margin-bottom: 1.2rem;
+
+}
+
+.bn-r2-credentials h3 {
+
+    color: #2f5d50;
+    margin: 0 0 .7rem;
+    font-size: 1.1rem;
+
+}
+
+.bn-r2-credential-list {
+
+    margin: .4rem 0 0;
+    padding-left: 1.2rem;
+
+}
+
+.bn-r2-credential-list li {
+
+    margin: .4rem 0;
+
+}
+
+.bn-r2-cert-visual .warm-panel {
+
+    margin-top: 1rem;
+
+}
+
+.bn-r2-contact-grid {
+
+    margin: 0 0 1.4rem;
+
+}
+
+.bn-r2-contact-grid .card {
+
+    margin-bottom: 0;
+
+}
+
+.bn-r2-contact-grid a {
+
+    overflow-wrap: anywhere;
+
+}
+
+.bn-r2-email-action {
+
+    margin: 1rem 0 0;
+
+}
+
+@media (max-width: 950px) {
+
+    .bn-r2-photo-grid.bn-r2-three,
+    .bn-r2-credentials {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+@media (max-width: 640px) {
+
+    .bn-r2-photo-grid,
+    .bn-r2-photo-grid.bn-r2-three,
+    .bn-r2-services-grid,
+    .bn-r2-credentials {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
