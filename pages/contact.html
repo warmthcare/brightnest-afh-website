@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="../assets/css/styles.css" />
   <meta name="description" content="Contact BrightNest Adult Family Home in the Spokane area. Call the home at (509) 795-9740 or email us to ask about care and arrange a visit." />
   <link rel="stylesheet" href="../assets/css/brightnest-photography.css" />
+  <link rel="stylesheet" href="../assets/css/brightnest-enquiry.css" />
 </head>
 <body>
 
@@ -30,7 +31,7 @@
           <span>Call BrightNest</span>
           <strong>(509) 795-9740</strong>
         </a>
-        <a class="button bn-visit-button" href="../pages/contact.html">Request a Visit</a>
+        <a class="button bn-visit-button" href="#enquiry-form">Request a Visit</a>
       </div>
     </div>
     <div class="bn-nav-band">
@@ -56,11 +57,82 @@
           fit for your loved one. We welcome your questions and are here to help you navigate
           the process with clarity and support.
         </p>
-      <div class="cta-row"><a class="button" href="tel:+15097959740">Call BrightNest</a><a class="button button-secondary" href="mailto:care@brightnestafh.com">Email Us</a></div></div>
+      <div class="cta-row bn-enquiry-hero-actions">
+          <a class="button bn-enquiry-jump" href="#enquiry-form" hidden>Request Information</a>
+          <div class="bn-enquiry-direct-actions">
+            <a class="button button-secondary bn-enquiry-call bn-enquiry-direct-button" href="tel:+15097959740" aria-label="Call BrightNest at (509) 795-9740">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3H5a2 2 0 0 0-2 2c0 8.84 7.16 16 16 16a2 2 0 0 0 2-2v-4l-5-2-2 3a12 12 0 0 1-6-6l3-2-2-5z"/></svg><span>Call</span>
+            </a>
+            <a class="button button-secondary bn-enquiry-direct-button" href="mailto:care@brightnestafh.com" aria-label="Email BrightNest at care@brightnestafh.com">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email</span>
+            </a>
+          </div>
+        </div></div>
 <figure class="bn-photo bn-hero-photo"><img src="../assets/images/brightnest-photos/brightnest-exterior-05-800.webp" srcset="../assets/images/brightnest-photos/brightnest-exterior-05-480.webp 480w, ../assets/images/brightnest-photos/brightnest-exterior-05-800.webp 800w, ../assets/images/brightnest-photos/brightnest-exterior-05-1200.webp 1200w, ../assets/images/brightnest-photos/brightnest-exterior-05-full.webp 1672w" sizes="(max-width: 760px) 92vw, 530px" width="800" height="450" alt="Covered entrance with a white front door, illuminated porch, potted flowers, welcome mat and BrightNest Adult Family Home signage." style="object-position:50% 50%" loading="eager" fetchpriority="high"><figcaption>A warm welcome begins at our front door.</figcaption></figure>
 </div>
 </section>
-  
+
+    <section id="enquiry-form" class="bn-enquiry-section" aria-labelledby="bn-enquiry-title" hidden>
+      <div class="container">
+        <div class="card bn-enquiry-card">
+          <h2 id="bn-enquiry-title">Request Information or a Visit</h2>
+          <p class="bn-enquiry-intro">We welcome your enquiries and look forward to connecting with you.</p>
+          <p id="bn-enquiry-preview" class="bn-enquiry-preview" hidden>Local test only — please use fictional information.</p>
+          <form id="bn-enquiry" action="https://formspree.io/f/xzegaqgr" method="post" aria-describedby="bn-enquiry-privacy">
+            <fieldset class="bn-enquiry-fields" id="bn-enquiry-fields" disabled>
+              <legend class="bn-enquiry-sr">Enquiry details</legend>
+              <div class="bn-enquiry-field">
+                <label for="bn-enquiry-name">Full name <span>(required)</span></label>
+                <input id="bn-enquiry-name" name="name" type="text" autocomplete="name" minlength="2" maxlength="100" required placeholder="Your full name" />
+              </div>
+              <p id="bn-enquiry-contact-hint" class="bn-enquiry-hint">Please provide a phone number or email address so we can respond.</p>
+              <div class="bn-enquiry-contact-row">
+                <div class="bn-enquiry-field">
+                  <label for="bn-enquiry-phone">Phone number <span id="bn-phone-required" hidden>(required)</span></label>
+                  <input id="bn-enquiry-phone" name="phone" type="tel" autocomplete="tel" maxlength="25" placeholder="Your phone number" aria-describedby="bn-enquiry-contact-hint" />
+                </div>
+                <div class="bn-enquiry-field">
+                  <label for="bn-enquiry-email">Email address <span id="bn-email-required" hidden>(required)</span></label>
+                  <input id="bn-enquiry-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="Your email address" aria-describedby="bn-enquiry-contact-hint" />
+                </div>
+              </div>
+              <div class="bn-enquiry-field">
+                <label for="bn-enquiry-purpose">Purpose of enquiry <span>(required)</span></label>
+                <select id="bn-enquiry-purpose" name="purpose" required>
+                  <option value="" disabled selected>Select an option</option>
+                  <option value="General information">General information</option>
+                  <option value="Room availability">Room availability</option>
+                  <option value="Request a home visit">Request a home visit</option>
+                  <option value="Professional referral enquiry">Professional referral enquiry</option>
+                  <option value="Other general enquiry">Other general enquiry</option>
+                </select>
+              </div>
+              <fieldset class="bn-enquiry-method">
+                <legend>Preferred contact method <span>(required)</span></legend>
+                <div class="bn-enquiry-radio-row">
+                  <label><input type="radio" name="contact_method" value="Phone" required /> Phone</label>
+                  <label><input type="radio" name="contact_method" value="Email" required /> Email</label>
+                  <label><input type="radio" name="contact_method" value="Either" required /> Either</label>
+                </div>
+              </fieldset>
+              <div class="bn-enquiry-field">
+                <label for="bn-enquiry-message">Additional comments or questions <span>(optional)</span></label>
+                <p id="bn-enquiry-privacy" class="bn-enquiry-privacy">Please do not submit confidential medical or resident information through this form, including diagnoses, medical history, or other sensitive personal information.</p>
+                <textarea id="bn-enquiry-message" name="message" rows="4" maxlength="500" placeholder="How can we help you?" aria-describedby="bn-enquiry-privacy bn-enquiry-count"></textarea>
+                <p id="bn-enquiry-count" class="bn-enquiry-count">0 / 500 characters</p>
+              </div>
+              <div id="bn-enquiry-turnstile" data-sitekey="0x4AAAAAAG3us76quh_FDkDC"></div>
+              <p id="bn-enquiry-security" class="bn-enquiry-hint" role="status" aria-live="polite">Loading security verification…</p>
+              <button id="bn-enquiry-retry" class="button button-secondary bn-enquiry-retry" type="button" hidden>Retry security verification</button>
+              <button class="button bn-enquiry-submit" type="submit">Submit Enquiry</button>
+            </fieldset>
+          </form>
+          <p id="bn-enquiry-result" class="bn-enquiry-result" role="status" aria-live="polite" tabindex="-1" hidden></p>
+          <p class="bn-enquiry-alternative">Prefer to speak with us directly? Call <a href="tel:+15097959740">(509) 795-9740</a>.</p>
+        </div>
+      </div>
+    </section>
+
     <section>
       <div class="container">
         <div class="bn-intro-grid bn-r2-contact-grid"><div class="card">
@@ -112,10 +184,14 @@
           to support you with thoughtful guidance and clear communication.
         </p>
   
-        <div class="cta-row">
-          <a class="button" href="tel:+15097959740">Call Now</a>
-        </div>
-      <p class="bn-r2-email-action"><a href="mailto:care@brightnestafh.com">Email BrightNest to arrange a visit</a></p></div>
+        <div class="cta-row bn-enquiry-closing-actions">
+          <a class="button" href="tel:+15097959740" aria-label="Call BrightNest at (509) 795-9740">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3H5a2 2 0 0 0-2 2c0 8.84 7.16 16 16 16a2 2 0 0 0 2-2v-4l-5-2-2 3a12 12 0 0 1-6-6l3-2-2-5z"/></svg><span>Call BrightNest</span>
+          </a>
+          <a class="button button-secondary" href="mailto:care@brightnestafh.com" aria-label="Email BrightNest at care@brightnestafh.com">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email BrightNest</span>
+          </a>
+        </div></div>
 <figure class="bn-photo"><img src="../assets/images/brightnest-photos/brightnest-living-area-01-800.webp" srcset="../assets/images/brightnest-photos/brightnest-living-area-01-480.webp 480w, ../assets/images/brightnest-photos/brightnest-living-area-01-800.webp 800w, ../assets/images/brightnest-photos/brightnest-living-area-01-1200.webp 1200w, ../assets/images/brightnest-photos/brightnest-living-area-01-full.webp 1671w" sizes="(max-width: 760px) 92vw, 530px" width="800" height="451" alt="Open-plan living area at BrightNest with brown leather sofas, wood-look flooring, a vaulted ceiling and adjoining dining area and kitchen." style="object-position:50% 50%" loading="lazy" decoding="async"><figcaption>A comfortable, welcoming home designed around everyday living.</figcaption></figure>
 </div>
 </section>
@@ -151,7 +227,7 @@
           </address>
           <a class="bn-footer-phone" href="tel:+15097959740">(509) 795-9740</a>
           <a class="bn-footer-email" href="mailto:care@brightnestafh.com">care@brightnestafh.com</a>
-          <a class="bn-footer-visit" href="../pages/contact.html">Request a Visit</a>
+          <a class="bn-footer-visit" href="#enquiry-form">Request a Visit</a>
         </div>
       </div>
       <div class="bn-footer-bottom">
@@ -161,5 +237,6 @@
   </footer>
 
   <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/brightnest-enquiry.js?v=3.2"></script>
 </body>
 </html>
