@@ -10,13 +10,32 @@
 </head>
 <body>
 
-  <header>
-    <div class="container">
-      <h1>BrightNest Adult Family Home</h1>
-      <p>Where Care Feels Like Home.</p>
-  
-      <nav>
-        <a href="index.html" class="active">Home</a>
+  <a class="bn-skip-link" href="#main-content">Skip to main content</a>
+  <header class="bn-site-header">
+    <div class="bn-site-shell bn-header-top">
+      <a class="bn-brand" href="index.html" aria-label="BrightNest Adult Family Home — Home">
+        <img class="bn-brand-emblem" src="assets/images/brand/brightnest-emblem.webp" width="256" height="256" alt="" />
+        <span class="bn-brand-text">
+          <span class="bn-brand-name">BrightNest</span>
+          <span class="bn-brand-type">Adult Family Home</span>
+          <span class="bn-brand-tagline">Where Care Feels Like Home.</span>
+        </span>
+      </a>
+      <button class="bn-menu-toggle" type="button" aria-expanded="false" aria-controls="bn-primary-nav" hidden>
+        <span class="bn-menu-mark" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+      <div class="bn-header-actions">
+        <a class="bn-header-call" href="tel:+15097959740">
+          <span>Call BrightNest</span>
+          <strong>(509) 795-9740</strong>
+        </a>
+        <a class="button bn-visit-button" href="pages/contact.html">Request a Visit</a>
+      </div>
+    </div>
+    <div class="bn-nav-band">
+      <nav id="bn-primary-nav" class="bn-site-nav bn-site-shell" aria-label="Main navigation">
+        <a href="index.html" class="active" aria-current="page">Home</a>
         <a href="pages/about.html">About</a>
         <a href="pages/services.html">Services</a>
         <a href="pages/our-home.html">Our Home</a>
@@ -27,12 +46,12 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     
     <section class="hero bn-photo-intro">
 <div class="container bn-intro-grid">
 <div class="bn-intro-copy">
-        <h2>Compassionate, personalized care in a true home setting.</h2>
+        <h1 class="bn-page-title">Compassionate, personalized care in a true home setting.</h1>
         <p>
           BrightNest Adult Family Home provides compassionate, personalized care for adults in the Spokane area with a wide range of care needs, including dementia, mental health conditions and those requiring additional daily support. Our welcoming residential environment promotes comfort, dignity and a sense of belonging.
         </p>
@@ -190,9 +209,42 @@
 
   </main>
 
-  <footer>
-    <div class="site-footer-inner">
-      <p>BrightNest Adult Family Home • Where Care Feels Like Home.</p>
+  <footer class="bn-site-footer">
+    <div class="bn-site-shell">
+      <div class="bn-footer-grid">
+        <div class="bn-footer-brand">
+          <a href="index.html">
+            <img class="bn-footer-logo" src="assets/images/brand/brightnest-logo.webp" width="480" height="480" loading="lazy" decoding="async" alt="BrightNest Adult Family Home" />
+          </a>
+          <p class="bn-footer-tagline">Where Care Feels Like Home.</p>
+        </div>
+        <div class="bn-footer-links">
+          <h2>Explore BrightNest</h2>
+          <nav class="bn-footer-nav" aria-label="Footer navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/services.html">Services</a>
+        <a href="pages/our-home.html">Our Home</a>
+        <a href="pages/certifications.html">Certifications</a>
+        <a href="pages/faq.html">FAQ</a>
+        <a href="pages/contact.html">Contact</a>
+          </nav>
+        </div>
+        <div class="bn-footer-contact">
+          <h2>Contact BrightNest</h2>
+          <address>
+            <strong>BrightNest Adult Family Home LLC</strong><br />
+            12660 N Mayfair Rd<br />
+            Spokane, WA 99218
+          </address>
+          <a class="bn-footer-phone" href="tel:+15097959740">(509) 795-9740</a>
+          <a class="bn-footer-email" href="mailto:care@brightnestafh.com">care@brightnestafh.com</a>
+          <a class="bn-footer-visit" href="pages/contact.html">Request a Visit</a>
+        </div>
+      </div>
+      <div class="bn-footer-bottom">
+        <p>&copy; 2026 BrightNest Adult Family Home LLC</p>
+      </div>
     </div>
   </footer>
 
