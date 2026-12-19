@@ -371,17 +371,28 @@ main button:focus-visible {
   outline-offset: 3px;
 }
 
+/* Release 3.1 — stronger, aligned header and navigation identity. */
+.bn-site-header a:focus-visible,
+.bn-site-header button:focus-visible {
+  outline-color: var(--bn-gold);
+}
+
 .bn-site-header {
-  background: var(--bn-white);
+  background: var(--bn-deep);
   padding: 0;
-  border-bottom: 1px solid var(--bn-line);
-  box-shadow: 0 3px 16px rgba(31, 42, 38, .035);
+  border-bottom: 1px solid #244b40;
+  box-shadow: 0 3px 16px rgba(31, 42, 38, .06);
 }
 
 .bn-site-shell {
   max-width: 1120px;
   margin: 0 auto;
   padding-inline: 1.5rem;
+}
+
+/* Match the principal content container without changing the approved footer. */
+.bn-site-header .bn-site-shell {
+  max-width: 960px;
 }
 
 .bn-header-top {
@@ -396,7 +407,7 @@ main button:focus-visible {
   display: inline-flex;
   align-items: center;
   gap: .85rem;
-  color: var(--bn-deep);
+  color: var(--bn-cream);
   min-width: 0;
   flex-shrink: 0;
   border-radius: .5rem;
@@ -437,7 +448,7 @@ main button:focus-visible {
 }
 
 .bn-brand-tagline {
-  color: var(--bn-forest);
+  color: var(--bn-gold);
   font-family: var(--bn-display);
   font-style: italic;
   font-size: .91rem;
@@ -457,13 +468,14 @@ main button:focus-visible {
   align-items: flex-start;
   justify-content: center;
   min-height: 48px;
-  font-size: .78rem;
+  font-size: .84rem;
   line-height: 1.35;
-  color: var(--bn-forest);
+  color: var(--bn-cream);
 }
 
 .bn-header-call strong {
   font-size: 1.13rem;
+  color: var(--bn-white);
   white-space: nowrap;
 }
 
@@ -474,53 +486,60 @@ main button:focus-visible {
   justify-content: center;
   padding: .8rem 1.15rem;
   white-space: nowrap;
-  background: var(--bn-forest);
-  color: var(--bn-white);
+  background: var(--bn-gold);
+  color: var(--bn-deep);
   border-radius: .55rem;
   box-shadow: none;
 }
 
+.bn-visit-button:hover {
+  background: #f2c671;
+  color: var(--bn-deep);
+  opacity: 1;
+}
+
 .bn-nav-band {
-  border-top: 1px solid var(--bn-line);
-  background: #fcfaf7;
+  border-top: 1px solid #b48a40;
+  background: var(--bn-forest);
 }
 
 .bn-site-nav {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
   flex-wrap: wrap;
-  gap: .2rem .7rem;
-  padding-block: .35rem;
+  gap: .25rem .55rem;
+  padding-block: .4rem;
 }
 
 .bn-site-nav a {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
-  padding: .55rem .78rem;
+  min-height: 48px;
+  padding: .55rem .85rem;
   border-radius: .4rem;
-  color: var(--bn-ink);
-  font-size: .92rem;
+  color: var(--bn-white);
+  font-size: 1.0625rem;
   white-space: nowrap;
 }
 
 .bn-site-nav a:hover {
-  background: #e6efe9;
+  background: #244b40;
+  color: var(--bn-white);
   text-decoration: none;
 }
 
 .bn-site-nav a.active {
-  background: var(--bn-forest);
-  color: var(--bn-white);
+  background: var(--bn-cream);
+  color: var(--bn-deep);
 }
 
 .bn-menu-toggle {
   display: none;
-  border: 1px solid #cad7cf;
+  border: 1px solid #9db4b6;
   border-radius: .55rem;
-  background: var(--bn-white);
-  color: var(--bn-forest);
+  background: transparent;
+  color: var(--bn-cream);
   font: inherit;
   font-size: .72rem;
   line-height: 1;
@@ -745,7 +764,7 @@ main button:focus-visible {
 
   .bn-header-call {
     align-items: center;
-    border: 1px solid #b7cbc2;
+    border: 1px solid #9db4b6;
     border-radius: .55rem;
     padding: .4rem .2rem;
     min-height: 48px;
@@ -768,8 +787,9 @@ main button:focus-visible {
   }
 
   .bn-site-nav a {
-    min-height: 44px;
+    min-height: 48px;
     padding: .55rem .75rem;
+    font-size: 1rem;
   }
 
   .bn-menu-ready[data-menu-open="false"] .bn-nav-band {
@@ -859,5 +879,102 @@ main button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .bn-skip-link {
     transition: none;
+  }
+}
+
+/* Release 3.1 — homepage-only photographic hierarchy and care cards.
+   Shared styles, the approved header and original photo assets stay intact. */
+.bn-home-care-grid {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 641px) {
+  .bn-home-care-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Desktop comparison: give the real home a substantially larger visual share.
+   Keep the fixed right edge and original mobile layout; desktop uses a taller photo frame. */
+@media (min-width: 960px) {
+  .bn-home-hero .bn-intro-grid {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 1.5rem;
+  }
+
+  .bn-home-hero .bn-page-title {
+    font-size: 2.15rem;
+  }
+
+  /* Extend the top of the desktop photo toward the headline.
+     Make the frame taller without stretching the original image. */
+  .bn-home-hero .bn-hero-photo {
+    align-self: start;
+    margin-top: .25rem;
+  }
+
+  .bn-home-hero .bn-hero-photo img {
+    aspect-ratio: 3 / 2;
+    height: auto;
+    object-fit: cover;
+  }
+
+  /* Retain both full-size labels within the narrower text column. */
+  .bn-home-hero .cta-row {
+    gap: .5rem;
+  }
+
+  .bn-home-hero .cta-row .button {
+    padding-inline: .75rem;
+  }
+}
+
+/* Keep the homepage welcome block compact without changing its image or grid. */
+.bn-home-welcome .warm-panel {
+  padding: 1.25rem;
+}
+
+.bn-home-welcome .section-heading {
+  line-height: 1.22;
+  margin-bottom: .7rem;
+}
+
+.bn-home-welcome .section-subtext {
+  margin-bottom: 0;
+}
+
+.bn-home-welcome .cta-row {
+  margin-top: 1rem;
+}
+
+/* Align the desktop welcome photograph and its caption with the compact panel.
+   The source image and narrower-screen natural proportions remain unchanged. */
+@media (min-width: 960px) {
+  .bn-home-welcome .image-panel .bn-photo img {
+    aspect-ratio: 3 / 2;
+    height: auto;
+    object-fit: cover;
+  }
+}
+
+/* Qualifications: separate experience from the top two-column introduction. */
+.bn-qualification-experience {
+  margin: 1.5rem 0 0;
+}
+
+.bn-qualification-experience .bn-r2-credential-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .55rem 1.5rem;
+  margin-top: .65rem;
+}
+
+.bn-qualification-experience .bn-r2-credential-list li {
+  margin: 0;
+}
+
+@media (min-width: 641px) {
+  .bn-qualification-experience .bn-r2-credential-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
