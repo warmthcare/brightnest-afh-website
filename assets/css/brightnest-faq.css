@@ -1,0 +1,70 @@
+/* BrightNest Step 2.14C — FAQ page only */
+.bn-faq-content .bn-faq-list {
+  display: grid;
+  gap: .7rem;
+}
+.bn-faq-content .bn-faq-item {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  overflow: clip;
+}
+.bn-faq-content .bn-faq-item summary {
+  padding: 1rem 1.25rem;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  color: #1f2a26;
+  overflow-wrap: anywhere;
+}
+.bn-faq-content .bn-faq-item summary::marker {
+  color: #2f5d50;
+}
+.bn-faq-content .bn-faq-item summary:hover {
+  background: #f2f7f3;
+}
+.bn-faq-content .bn-faq-item summary:focus-visible {
+  outline: 3px solid #2f5d50;
+  outline-offset: -4px;
+  border-radius: 12px;
+}
+.bn-faq-content .bn-faq-item[open] > summary {
+  background: #e6efe9;
+}
+.bn-faq-content .bn-faq-answer {
+  padding: 1rem 1.25rem 1.1rem;
+  color: #44514c;
+}
+.bn-faq-content .bn-faq-answer p,
+.bn-faq-content .bn-faq-answer ol {
+  margin: 0 0 .7rem;
+}
+.bn-faq-content .bn-faq-answer p:last-child,
+.bn-faq-content .bn-faq-answer ol:last-child {
+  margin-bottom: 0;
+}
+.bn-faq-content .bn-faq-answer ol {
+  padding-left: 1.4rem;
+}
+.bn-faq-content .bn-faq-answer li {
+  padding-left: .1rem;
+  margin-bottom: .4rem;
+}
+.bn-faq-content .bn-faq-answer li:last-child {
+  margin-bottom: 0;
+}
+.bn-faq-content .bn-faq-answer a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+@media (max-width: 640px) {
+  .bn-faq-content .bn-faq-item summary {
+    padding: .95rem 1rem;
+    font-size: 1.05rem;
+  }
+  .bn-faq-content .bn-faq-answer {
+    padding: .9rem 1rem 1rem;
+  }
+}

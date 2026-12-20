@@ -1,0 +1,67 @@
+/* BrightNest Step 2.14D — provider profile and linked identity only */
+.bn-provider-section .bn-provider-card {
+  display: grid;
+  grid-template-columns: minmax(180px, clamp(270px, 34vw, 310px)) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  padding: clamp(1.25rem, 3vw, 2rem);
+  margin-bottom: 0;
+}
+.bn-provider-section .bn-provider-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 310px;
+  border-radius: 14px;
+  margin-inline: auto;
+}
+.bn-provider-section .bn-provider-copy {
+  min-width: 0;
+}
+.bn-provider-section .bn-provider-copy h3 {
+  color: #1f2a26;
+  font-size: clamp(1.35rem, 2.5vw, 1.65rem);
+  line-height: 1.3;
+  margin: 0 0 .35rem;
+}
+.bn-provider-section .bn-provider-copy .bn-provider-credentials {
+  display: block;
+  color: #44514c;
+  font-size: .82em;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-top: .15rem;
+}
+.bn-provider-section .bn-provider-role {
+  color: #2f5d50;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+.bn-provider-section .bn-provider-copy p:not(.bn-provider-role) {
+  color: #44514c;
+  margin-bottom: .8rem;
+}
+.bn-provider-section .bn-provider-copy .cta-row {
+  margin-top: 1rem;
+}
+.bn-provider-name-link {
+  color: #2f5d50;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+@media (max-width: 720px) {
+  .bn-provider-section .bn-provider-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.2rem;
+    padding: 1.1rem;
+  }
+  .bn-provider-section .bn-provider-portrait {
+    max-width: 250px;
+  }
+  .bn-provider-section .bn-provider-copy .button {
+    width: 100%;
+    text-align: center;
+  }
+}

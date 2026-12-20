@@ -1,0 +1,70 @@
+/* BrightNest Step 2.14B — Services page only */
+.bn-services-content .bn-services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: stretch;
+}
+.bn-services-content .bn-services-grid--specialty {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.bn-services-content .bn-service-card {
+  min-width: 0;
+  margin: 0;
+  padding: 1.35rem;
+}
+.bn-services-content .bn-service-card h3 {
+  color: #1f2a26;
+  font-size: 1.25rem;
+  line-height: 1.35;
+  margin: 0 0 .65rem;
+}
+.bn-services-content .bn-service-card p {
+  color: #44514c;
+  margin: 0 0 .65rem;
+}
+.bn-services-content .bn-service-card p:last-child {
+  margin-bottom: 0;
+}
+.bn-services-content .bn-service-card ul {
+  padding-left: 1.2rem;
+  margin: 0;
+}
+.bn-services-content .bn-service-card li {
+  margin: 0 0 .28rem;
+}
+.bn-services-content .bn-service-card li:last-child {
+  margin-bottom: 0;
+}
+.bn-services-content .bn-service-card li::marker {
+  color: #2f5d50;
+}
+.bn-services-content .bn-services-qualifications {
+  margin: 1.15rem 0 0;
+  color: #44514c;
+}
+.bn-services-content .bn-services-qualifications a {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+  font-weight: 600;
+}
+.bn-services-content .bn-services-note {
+  padding: 1rem 1.2rem;
+  background: #e6efe9;
+  border-radius: 10px;
+  margin: 1rem 0 0;
+  color: #233a32;
+}
+@media (max-width: 900px) {
+  .bn-services-content .bn-services-grid--specialty {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 640px) {
+  .bn-services-content .bn-services-grid {
+    grid-template-columns: 1fr;
+  }
+  .bn-services-content .bn-service-card {
+    padding: 1.1rem;
+  }
+}
