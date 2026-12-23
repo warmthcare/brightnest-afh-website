@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="../assets/css/styles.css" />
   <meta name="description" content="Request information or arrange a visit to BrightNest Adult Family Home in Spokane. Call (509) 795-9740 or send an enquiry through our contact form." />
   <link rel="stylesheet" href="../assets/css/brightnest-photography.css" />
-  <link rel="stylesheet" href="../assets/css/brightnest-enquiry.css" />
+  <link rel="stylesheet" href="../assets/css/brightnest-enquiry.css?v=215h" />
   <!-- Technical SEO and sharing metadata -->
   <link rel="canonical" href="https://www.brightnestafh.com/pages/contact.html" />
   <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 96x96" />
@@ -73,7 +73,7 @@
           <span>Call BrightNest</span>
           <strong>(509) 795-9740</strong>
         </a>
-        <a class="button bn-visit-button" href="#enquiry-form">Request a Visit</a>
+        <a class="button bn-visit-button" href="#schedule-tour">Request a Visit</a>
       </div>
     </div>
     <div class="bn-nav-band">
@@ -119,8 +119,19 @@
         <div class="card bn-enquiry-card">
           <h2 id="bn-enquiry-title">Request Information or a Visit</h2>
           <p class="bn-enquiry-intro">We welcome your enquiries and look forward to connecting with you.</p>
-          <p id="bn-enquiry-preview" class="bn-enquiry-preview" hidden>Local test only — please use fictional information.</p>
-          <form id="bn-enquiry" action="https://formspree.io/f/xzegaqgr" method="post" aria-describedby="bn-enquiry-privacy">
+          <p id="bn-enquiry-preview" class="bn-enquiry-preview" hidden>Local test only — please use fictional enquiry information. Enquiry submissions are simulated; the tour calendar is live.</p>
+          <div class="bn-enquiry-field bn-enquiry-purpose" id="schedule-tour">
+            <label for="bn-enquiry-purpose">Purpose of enquiry <span>(required)</span></label>
+            <select id="bn-enquiry-purpose" name="purpose" form="bn-enquiry" required>
+              <option value="" disabled selected>Select an option</option>
+              <option value="General information">General information</option>
+              <option value="Room availability">Room availability</option>
+              <option value="Schedule a Tour">Schedule a Tour</option>
+              <option value="Professional referral enquiry">Professional referral enquiry</option>
+              <option value="Other general enquiry">Other general enquiry</option>
+            </select>
+          </div>
+          <form id="bn-enquiry" method="post" aria-describedby="bn-enquiry-privacy" hidden>
             <fieldset class="bn-enquiry-fields" id="bn-enquiry-fields" disabled>
               <legend class="bn-enquiry-sr">Enquiry details</legend>
               <div class="bn-enquiry-field">
@@ -137,17 +148,6 @@
                   <label for="bn-enquiry-email">Email address <span id="bn-email-required" hidden>(required)</span></label>
                   <input id="bn-enquiry-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="Your email address" aria-describedby="bn-enquiry-contact-hint" />
                 </div>
-              </div>
-              <div class="bn-enquiry-field">
-                <label for="bn-enquiry-purpose">Purpose of enquiry <span>(required)</span></label>
-                <select id="bn-enquiry-purpose" name="purpose" required>
-                  <option value="" disabled selected>Select an option</option>
-                  <option value="General information">General information</option>
-                  <option value="Room availability">Room availability</option>
-                  <option value="Request a home visit">Request a home visit</option>
-                  <option value="Professional referral enquiry">Professional referral enquiry</option>
-                  <option value="Other general enquiry">Other general enquiry</option>
-                </select>
               </div>
               <fieldset class="bn-enquiry-method">
                 <legend>Preferred contact method <span>(required)</span></legend>
@@ -169,6 +169,17 @@
               <button class="button bn-enquiry-submit" type="submit">Submit Enquiry</button>
             </fieldset>
           </form>
+          <div id="bn-tour" class="bn-tour" role="region" aria-labelledby="bn-tour-title" hidden>
+            <h3 id="bn-tour-title">Schedule your home tour</h3>
+            <p class="bn-enquiry-hint">Choose an available date and time for your 45-minute in-person tour. BrightNest is in Spokane (Pacific Time); check the time zone shown in the calendar.</p>
+            <p class="bn-enquiry-privacy">Cal.com manages the booking and sends your confirmation and reminder. Please provide only your own contact details, not confidential medical or resident information.</p>
+            <p id="bn-tour-status" class="bn-tour-status" role="status" aria-live="polite" hidden></p>
+            <div id="bn-tour-calendar" class="bn-tour-calendar"></div>
+            <p class="bn-tour-alternative">
+              <a href="https://cal.com/brightnestafh/home-tour" target="_blank" rel="noopener noreferrer">Open the booking calendar in a new tab</a>
+              or <button type="button" id="bn-tour-enquire" class="bn-tour-link">send an enquiry instead</button> if you need help arranging a visit.
+            </p>
+          </div>
           <p id="bn-enquiry-result" class="bn-enquiry-result" role="status" aria-live="polite" tabindex="-1" hidden></p>
           <p class="bn-enquiry-alternative">Prefer to speak with us directly? Call <a href="tel:+15097959740">(509) 795-9740</a>.</p>
         </div>
@@ -269,7 +280,7 @@
           </address>
           <a class="bn-footer-phone" href="tel:+15097959740">(509) 795-9740</a>
           <a class="bn-footer-email" href="mailto:care@brightnestafh.com">care@brightnestafh.com</a>
-          <a class="bn-footer-visit" href="#enquiry-form">Request a Visit</a>
+          <a class="bn-footer-visit" href="#schedule-tour">Request a Visit</a>
         </div>
       </div>
       <div class="bn-footer-bottom">
@@ -279,6 +290,6 @@
   </footer>
 
   <script src="../assets/js/main.js"></script>
-  <script src="../assets/js/brightnest-enquiry.js?v=3.2"></script>
+  <script src="../assets/js/brightnest-enquiry.js?v=215h-d1"></script>
 </body>
 </html>

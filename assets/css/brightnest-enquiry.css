@@ -126,3 +126,16 @@
   outline: 3px solid var(--bn-forest);
   outline-offset: 3px;
 }
+
+/* Purpose-first conditional enquiry and live tour booking. */
+.bn-enquiry-purpose { margin-bottom: 1.25rem; }
+#schedule-tour { scroll-margin-top: 1.5rem; }
+.bn-tour { min-width: 0; display: grid; gap: .75rem; }
+.bn-tour h3 { margin: 0; color: #1f2a26; font-size: 1.25rem; line-height: 1.35; }
+.bn-tour-calendar, .bn-tour-mount { width: 100%; min-width: 0; }
+.bn-tour-calendar iframe { display: block; max-width: 100%; border: 0; }
+.bn-tour-status { margin: 0; color: #4c5954; font-size: .94rem; padding: .75rem; background: #f4f5f1; border-radius: 8px; }
+.bn-tour-alternative { color: #4c5954; font-size: .94rem; margin: .25rem 0 0; overflow-wrap: anywhere; }
+.bn-tour-alternative a, .bn-tour-link { color: var(--bn-forest); font: inherit; font-weight: 600; text-decoration: underline; }
+.bn-tour-link { background: none; border: 0; cursor: pointer; padding: .2rem 0; }
+.bn-tour-alternative a:focus-visible, .bn-tour-link:focus-visible { outline: 3px solid var(--bn-forest); outline-offset: 3px; }
