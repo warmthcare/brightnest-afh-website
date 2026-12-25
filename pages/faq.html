@@ -237,27 +237,15 @@
           <a href="privacy-policy.html">Privacy Policy</a>
           <a href="consumer-health-data-privacy-policy.html">Consumer Health Data Privacy Policy</a>
         </nav>
-        <details class="bn-privacy-choices" data-bn-privacy-preview data-bn-privacy-release-ready="361-pages-v2" hidden>
+        <details class="bn-privacy-choices" data-bn-privacy-preview data-bn-privacy-release-ready="362-auto-v1" hidden>
           <summary>Privacy choices</summary>
           <div class="bn-privacy-choice-body">
-            <p>Optional analytics help improve BrightNest’s website by counting eligible views of Home, About, Services, Tour Our Home, Qualifications, FAQ and Contact. Privacy policies and the private dashboard are excluded. Contact counts cover only an eligible page view, not enquiries, bookings or form interactions.</p>
-            <fieldset class="bn-privacy-choice-fields">
-              <legend>Optional analytics permissions</legend>
-              <label class="bn-privacy-choice-label">
-                <input type="checkbox" data-bn-privacy-collect />
-                <span><strong>Allow collection</strong><span>Allow BrightNest to count eligible page views in daily totals using page codes only—not full URLs, referral addresses, visitor identifiers, contact, booking or clinical information.</span></span>
-              </label>
-              <label class="bn-privacy-choice-label">
-                <input type="checkbox" data-bn-privacy-share />
-                <span><strong>Allow sharing with Cloudflare</strong><span>Allow page codes to be sent to Cloudflare Workers and added to daily totals in Cloudflare D1. Cloudflare processes IP addresses and may process other request, security or diagnostic information.</span></span>
-              </label>
-            </fieldset>
+            <p>BrightNest automatically counts eligible views of its seven main pages in daily totals to improve the website. No visitor identifiers, full URLs, contact, booking or clinical information are included in the analytics payload. Cloudflare processes IP addresses and may process other request, security or diagnostic information.</p>
             <div class="bn-privacy-choice-actions">
-              <button type="button" class="bn-privacy-choice-button" data-bn-privacy-save>Save choices</button>
-              <button type="button" class="bn-privacy-choice-button" data-bn-privacy-decline>Decline / withdraw</button>
+              <button type="button" class="bn-privacy-choice-button" data-bn-analytics-stop>Stop analytics for this tab</button>
             </div>
-            <p class="bn-privacy-choice-status" data-bn-privacy-status role="status" aria-live="polite">Analytics is off by default.</p>
-            <p class="bn-privacy-choice-help">Both permissions are optional, unchecked by default, and must be saved to enable analytics. Choices apply only to this tab. Reopen Privacy choices to change or withdraw either permission. Withdrawal stops future attempts; counts already aggregated cannot be individually reversed. Declining does not affect website access, enquiries or tours. See our privacy policies for privacy requests.</p>
+            <p class="bn-privacy-choice-status" data-bn-privacy-status role="status" aria-live="polite"></p>
+            <p class="bn-privacy-choice-help">We respect browser privacy signals and previous refusals in this tab. Stopping prevents future attempts in this tab; accepted aggregate counts cannot be individually reversed. Your choice does not affect access, enquiries or tours. See our privacy policies for details.</p>
           </div>
         </details>
       </div>
@@ -268,6 +256,6 @@
   </footer>
 
   <script src="../assets/js/main.js?v=sticky-header-1"></script>
-  <script type="module" src="../assets/js/brightnest-consent-integration-v361.mjs"></script>
+  <script type="module" src="../assets/js/brightnest-automatic-integration-v362.mjs"></script>
 </body>
 </html>
