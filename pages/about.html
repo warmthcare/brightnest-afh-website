@@ -179,25 +179,24 @@
           <a class="bn-footer-visit" href="../pages/contact.html#schedule-tour">Request a Visit</a>
         </div>
       </div>
-      <div class="bn-privacy-preview" data-bn-privacy-preview hidden>
+      <div class="bn-privacy-preview">
         <nav class="bn-privacy-links" aria-label="Privacy policies">
           <a href="privacy-policy.html">Privacy Policy</a>
           <a href="consumer-health-data-privacy-policy.html">Consumer Health Data Privacy Policy</a>
         </nav>
-        <details class="bn-privacy-choices">
+        <details class="bn-privacy-choices" data-bn-privacy-preview data-bn-privacy-release-ready hidden>
           <summary>Privacy choices</summary>
           <div class="bn-privacy-choice-body">
-            <p class="bn-privacy-draft-note">Private local review — no analytics request is sent.</p>
-            <p>Optional page counts would help BrightNest understand interest in the About and Tour Our Home pages. Both permissions below are optional and off by default. In this local review, they only simulate a count; your choices never affect access to the website, enquiries or tours.</p>
+            <p>Optional page counts help BrightNest understand interest in the About and Tour Our Home pages and improve the website. Both permissions are optional, unchecked by default, and must be saved before a count can be sent. Your choices never affect access to the website, enquiries or tours.</p>
             <fieldset class="bn-privacy-choice-fields">
               <legend>Optional analytics permissions</legend>
               <label class="bn-privacy-choice-label">
                 <input type="checkbox" data-bn-privacy-collect />
-                <span><strong>Allow collection</strong><span>Allow BrightNest, in a future approved release, to count a visit to the About or Tour Our Home page in daily totals for website improvement. No full URL, referral address, performance measurements or visitor identifier would be included in the count.</span></span>
+                <span><strong>Allow collection</strong><span>Allow BrightNest to count eligible visits to About or Tour Our Home in daily totals for website improvement. The submitted count contains only the page code; it does not include a full URL, referral address, contact details or a visitor identifier.</span></span>
               </label>
               <label class="bn-privacy-choice-label">
                 <input type="checkbox" data-bn-privacy-share />
-                <span><strong>Allow sharing with Cloudflare Workers and D1</strong><span>Allow the fixed page code to be sent to Cloudflare Workers and stored as daily totals in D1 for the same purpose. Cloudflare would also process network information such as an IP address and may process additional request or diagnostic metadata; its practices are still under review. No contact, booking or clinical information is sent by this proposed analytics system.</span></span>
+                <span><strong>Allow sharing with Cloudflare Workers and D1</strong><span>Allow the page code to be sent to our infrastructure provider, Cloudflare Workers, and added to daily totals in Cloudflare D1 for the same purpose. Cloudflare processes network information such as an IP address and may process other request, security or diagnostic metadata. The analytics request does not include contact, booking or clinical information.</span></span>
               </label>
             </fieldset>
             <div class="bn-privacy-choice-actions">
@@ -205,7 +204,7 @@
               <button type="button" class="bn-privacy-choice-button" data-bn-privacy-decline>Decline / withdraw</button>
             </div>
             <p class="bn-privacy-choice-status" data-bn-privacy-status role="status" aria-live="polite">Analytics is off by default.</p>
-            <p class="bn-privacy-choice-help">Reopen Privacy choices at any time to change or withdraw either permission. The local test choices are separate from any future production preferences and are stored only in this browsing session. Withdrawal stops future attempts; an already accepted aggregate cannot be individually reversed.</p>
+            <p class="bn-privacy-choice-help">Reopen Privacy choices at any time to change or withdraw either permission. Your choices are saved only for this browser tab. Withdrawal stops future attempts; a count already added to an aggregate cannot be individually reversed. See our privacy policies for information about privacy requests.</p>
           </div>
         </details>
       </div>
@@ -216,6 +215,6 @@
   </footer>
 
   <script src="../assets/js/main.js?v=sticky-header-1"></script>
-  <script type="module" src="../assets/js/brightnest-consent-integration.mjs?v=216-integration-1"></script>
+  <script type="module" src="../assets/js/brightnest-consent-integration.mjs?v=360-analytics-1"></script>
 </body>
 </html>

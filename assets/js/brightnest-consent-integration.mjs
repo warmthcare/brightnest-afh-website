@@ -1,9 +1,9 @@
-// Step 2.16 private integration candidate. Publication/activation NOT approved.
-// Shipped configuration cannot send analytics to Cloudflare.
+// Release 3.6.0: owner-authorized optional analytics; separate consent and backend gates remain required.
+// Loopback preview uses a mock transport only.
 import {createDocumentCounter, eligibleBody} from './brightnest-aggregate-counter.mjs?v=216-integration-1';
 
 export const PUBLIC_RELEASE = Object.freeze({
-  enabled: false, privacyApproved: false, endpoint: null, policyRevision: null
+  enabled: true, privacyApproved: true, endpoint: 'https://brightnest-analytics-prod.brightnestafh.workers.dev/v1/count', policyRevision: '2026-12-25-v1'
 });
 const ORIGIN = 'https://www.brightnestafh.com';
 const ENDPOINT = 'https://brightnest-analytics-prod.brightnestafh.workers.dev/v1/count';
