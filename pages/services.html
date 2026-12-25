@@ -49,6 +49,7 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="../assets/css/brightnest-privacy-preview.css?v=216d-privacy-1" />
 </head>
 <body>
 
@@ -217,6 +218,36 @@
           <a class="bn-footer-visit" href="../pages/contact.html#schedule-tour">Request a Visit</a>
         </div>
       </div>
+      <div class="bn-privacy-preview" data-bn-privacy-preview hidden>
+        <nav class="bn-privacy-links" aria-label="Privacy policies">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="consumer-health-data-privacy-policy.html">Consumer Health Data Privacy Policy</a>
+        </nav>
+        <details class="bn-privacy-choices">
+          <summary>Privacy choices</summary>
+          <div class="bn-privacy-choice-body">
+            <p class="bn-privacy-draft-note">Local preview only — no analytics is collected or sent.</p>
+            <p>Optional analytics may help BrightNest understand general website use and performance. In this preview, the choices below only simulate whether a page would qualify. Your choices do not affect access to any website service.</p>
+            <fieldset class="bn-privacy-choice-fields">
+              <legend>Optional analytics permissions</legend>
+              <label class="bn-privacy-choice-label">
+                <input type="checkbox" data-bn-privacy-collect />
+                <span><strong>Allow collection</strong><span>For a future approved integration, allow the eligible page address, general referring source and performance information to be collected for website improvement.</span></span>
+              </label>
+              <label class="bn-privacy-choice-label">
+                <input type="checkbox" data-bn-privacy-share />
+                <span><strong>Allow sharing with Cloudflare Web Analytics</strong><span>For a future approved integration, allow the eligible page address, general referring source and performance information to be transmitted to Cloudflare for the same purpose. A network request would also expose an IP address to the provider during request handling.</span></span>
+              </label>
+            </fieldset>
+            <div class="bn-privacy-choice-actions">
+              <button type="button" class="bn-privacy-choice-button" data-bn-privacy-save>Save choices</button>
+              <button type="button" class="bn-privacy-choice-button" data-bn-privacy-decline>Decline / withdraw</button>
+            </div>
+            <p class="bn-privacy-choice-status" data-bn-privacy-status role="status" aria-live="polite">Analytics is off by default.</p>
+            <p class="bn-privacy-choice-help">Reopen Privacy choices at any time to change or withdraw either permission. Only your test choices are remembered in this tab. No names, contact details or clinical information are used.</p>
+          </div>
+        </details>
+      </div>
       <div class="bn-footer-bottom">
         <p>&copy; 2026 BrightNest Adult Family Home LLC</p>
       </div>
@@ -224,5 +255,6 @@
   </footer>
 
   <script src="../assets/js/main.js?v=sticky-header-1"></script>
+  <script type="module" src="../assets/js/brightnest-privacy-preview.js?v=216d-privacy-1"></script>
 </body>
 </html>

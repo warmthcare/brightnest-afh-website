@@ -1,0 +1,100 @@
+/* Local-only review controls. No existing header, gallery or form rules changed. */
+[data-bn-privacy-preview][hidden],
+[data-bn-privacy-unpublished][hidden] {
+  display: none !important;
+}
+
+.bn-privacy-preview {
+  border-top: 1px solid #416068;
+  margin-top: 1.75rem;
+  padding-top: .9rem;
+}
+
+.bn-privacy-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .25rem 1.25rem;
+  margin: 0;
+}
+
+.bn-privacy-links a,
+.bn-privacy-choices summary {
+  color: #f6f3ee;
+  font-size: 1rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  min-height: 44px;
+  padding: .5rem .35rem;
+  overflow-wrap: anywhere;
+}
+
+.bn-privacy-links a:focus-visible,
+.bn-privacy-choices summary:focus-visible,
+.bn-privacy-choice-button:focus-visible,
+.bn-privacy-choice-label input:focus-visible {
+  outline: 3px solid #53cdd1;
+  outline-offset: 4px;
+}
+
+.bn-privacy-choices {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.bn-privacy-choices summary {
+  cursor: pointer;
+  width: fit-content;
+  margin: 0 auto;
+  font-weight: 600;
+}
+
+.bn-privacy-choice-body {
+  background: #f6f3ee;
+  color: #1f2a26;
+  padding: clamp(1rem, 4vw, 1.5rem);
+  border: 1px solid #a6b6b0;
+  border-radius: .8rem;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.bn-privacy-choice-fields {
+  min-width: 0;
+  border: 1px solid #a6b6b0;
+  border-radius: .55rem;
+  padding: .75rem;
+  margin: 0 0 1rem;
+}
+
+.bn-privacy-choice-fields legend { font-weight: 700; padding: 0 .3rem; }
+.bn-privacy-choice-label { display: flex; gap: .75rem; align-items: flex-start; padding: .75rem .25rem; cursor: pointer; }
+.bn-privacy-choice-label + .bn-privacy-choice-label { border-top: 1px solid #c8d0ca; }
+.bn-privacy-choice-label > span { min-width: 0; flex: 1; }
+.bn-privacy-choice-label span span { display: block; }
+.bn-privacy-choice-label input { width: 1.3rem; height: 1.3rem; margin: .23rem 0 0; flex-shrink: 0; accent-color: #2f5d50; }
+.bn-privacy-choice-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.bn-privacy-choice-button {
+  border: 1px solid #2f5d50;
+  border-radius: .5rem;
+  background: #e8eee9;
+  color: #183c32;
+  padding: .6rem .8rem;
+  font: inherit;
+  font-weight: 700;
+  min-height: 44px;
+  flex: 1 1 10rem;
+  cursor: pointer;
+}
+.bn-privacy-choice-button:hover { background: #dce8e0; }
+.bn-privacy-choice-button:disabled { opacity: .6; cursor: default; }
+.bn-privacy-choice-status { margin: 1rem 0 .4rem; font-weight: 700; }
+.bn-privacy-choice-help { margin: 0; }
+.bn-privacy-draft-note { background: #f9e9c7; color: #473310; padding: .65rem .8rem; border-radius: .4rem; font-weight: 600; }
+.bn-privacy-document { max-width: 52rem; }
+.bn-privacy-policy { background: #fff; padding: clamp(1rem, 4vw, 2rem); border-radius: .8rem; overflow-wrap: anywhere; line-height: 1.75; }
+.bn-privacy-policy h1 { margin-top: 1rem; }
+.bn-privacy-policy-section { margin: 1.6rem 0 0; }
+.bn-privacy-policy-section h2 { margin-bottom: .55rem; font-size: 1.35rem; }
+.bn-privacy-policy-section address { font-style: normal; }
+.bn-privacy-policy a { text-decoration: underline; }
